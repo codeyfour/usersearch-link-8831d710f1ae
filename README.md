@@ -1,63 +1,80 @@
 # OSINT Toolkit
 
-A curated collection of OSINT tools, resources, and techniques
-for open-source research and verification.
+A curated collection of OSINT tools, resources, and techniques for open-source research and verification.
 
 ## Contents
 
 - [Reverse Image Search](#reverse-image-search)
+- [Anime and Illustrations](#anime-and-illustrations)
 - [Face Search](#face-search)
+- [Additional Resources](#additional-resources)
 - [Research Notes](#research-notes)
 
 ## Reverse Image Search
 
-### General Search Engines
-
-| Tool | Purpose | Link |
+| Tool | Description | Link |
 |---|---|---|
-| Google Lens | Visual search, objects, similar images, and related pages | [Website](https://lens.google/) |
-| Bing Visual Search | Image-based search and visually similar results | [Website](https://www.bing.com/visualsearch) |
-| Yandex Images | Reverse image search and similar images | [Website](https://yandex.com/images/) |
-| Baidu Images | Additional image search engine; Chinese interface | [Website](https://image.baidu.com/) |
+| Google Lens | Visual search for objects, similar images, and related webpages. | [Website](https://lens.google/) |
+| Bing Visual Search | Image-based search and visually similar results. | [Website](https://www.bing.com/visualsearch) |
+| Yandex Images | Reverse image search and similar images. | [Website](https://yandex.com/images/) |
+| Baidu Images | Additional image search engine with a Chinese interface. | [Website](https://image.baidu.com/) |
+| TinEye | Search for image copies and modified versions. | [Website](https://tineye.com/) |
+| Copyseeker | Search for image sources and appearances online. | [Website](https://copyseeker.net/) |
+| Lenso.ai | Search for image copies using the “Duplicates” category. | [Website](https://lenso.ai/) |
+| PicDetective | Reverse image search; reportedly useful for exact matches. Not independently tested. | [Website](https://picdetective.com/) |
 
-### Image Copies and Sources
+## Anime and Illustrations
 
-| Tool | Purpose | Link |
+| Tool | Description | Link |
 |---|---|---|
-| TinEye | Find image copies and modified versions | [Website](https://tineye.com/) |
-| Copyseeker | Find image sources and appearances online | [Website](https://copyseeker.net/) |
-| Lenso.ai | Search for image duplicates using the “Duplicates” category | [Website](https://lenso.ai/) |
-
-### Anime and Illustrations
-
-| Tool | Purpose | Link |
-|---|---|---|
-| SauceNAO | Find sources for artwork, anime, and manga images | [Website](https://saucenao.com/) |
+| SauceNAO | Source search for artwork, anime, and manga images. | [Website](https://saucenao.com/) |
 
 ## Face Search
 
-These services use facial similarity rather than matching
-only copies of an entire image. Listed for reference and
-checking your own image exposure.
+These services search by facial similarity rather than only matching copies of a complete image. Listed for reference and checking your own image exposure.
 
 | Tool | Link |
 |---|---|
 | PimEyes | [Website](https://pimeyes.com/) |
 | EyeMatch | [Website](https://eyematch.ai/) |
-| FaceOnLive | [Hugging Face Space](https://huggingface.co/spaces/FaceOnLive/Face-Search-Online) |
 | FaceCheck.ID | [Website](https://facecheck.id/) |
+| FaceOnLive | [Website](https://faceonlive.com/) · [Hugging Face Space](https://huggingface.co/spaces/FaceOnLive/Face-Search-Online) |
+
+## Additional Resources
+
+| Tool | Link |
+|---|---|
+| SurfFace | [Website](https://surfface.com/) |
+| Reversly | [Website](https://reversly.ai/) |
+| FaceSeek | [Website](https://faceseek.online/) |
 
 ## Research Notes
 
-- Try multiple search engines: their coverage differs.
-- Use the highest-quality version of an image available.
-- Try both the full image and relevant crops.
-- Domain filters narrow existing results; they do not provide
-  a complete search of the target platform.
-- No results do not prove that an image is original or a profile authentic.
-- A matching image does not establish who controls an account.
+### Image Search Workflow
+
+1. Start with the highest-quality image available.
+2. Remove screenshot borders and app interface elements.
+3. Search using multiple engines.
+4. Try the full image and relevant crops.
+5. Try a horizontally mirrored version if needed.
+6. Search additional photos separately.
+7. Open source pages and check the surrounding context.
+
+### Interpreting Results
+
+- No matches do not prove that an image is original or a profile is authentic.
+- A reused image does not establish who owns it or controls an account.
 - Facial similarity is not proof of identity.
 - Publication dates, indexing dates, and capture dates are different.
-- Check source pages and context before drawing conclusions.
-- Keep personal search-result links and sensitive material out of this repo.
-- Availability, features, and pricing may change.
+- The earliest result found is not necessarily the original source.
+- Image quality and visual style alone cannot reliably establish a photo’s age.
+- Private content is generally unavailable to public search engines.
+- No verified Snapchat-wide reverse image search is included in this collection.
+
+### Repository Notes
+
+- Inclusion is not an endorsement.
+- Distinguish provider claims, third-party reports, and independent testing.
+- Features, availability, and pricing may change.
+- Review privacy practices before uploading images.
+- Keep personal search-result links and sensitive material out of this repository.
