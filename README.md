@@ -4,6 +4,8 @@ A curated collection of OSINT tools, resources, and techniques for open-source r
 
 ## Contents
 
+- [Search Engines](#search-engines)
+- [Google Dorking & Search Operators](#google-dorking--search-operators)
 - [Reverse Image Search](#reverse-image-search)
 - [Anime and Illustrations](#anime-and-illustrations)
 - [Face Search](#face-search)
@@ -18,6 +20,48 @@ A curated collection of OSINT tools, resources, and techniques for open-source r
 - [Threat Intelligence](#threat-intelligence)
 - [Telegram-Based Resources](#telegram-based-resources)
 - [Research Notes](#research-notes)
+
+## Search Engines
+
+| Tool | Description | Link |
+|---|---|---|
+| Google | General web search with advanced search operators. | [Website](https://www.google.com/) |
+| Bing | Alternative web search with advanced search keywords. | [Website](https://www.bing.com/) |
+| Brave Search | Web search using an independent search index. | [Website](https://search.brave.com/) |
+| DuckDuckGo | Privacy-focused general web search. | [Website](https://duckduckgo.com/) |
+| Yandex | Additional search engine for comparing results across providers. | [Website](https://yandex.com/) |
+
+## Google Dorking & Search Operators
+
+Use search operators to narrow results by phrase, website, file type, or date.
+
+| Operator | Purpose | Example |
+|---|---|---|
+| `"phrase"` | Search for an exact phrase. | `"Alex Example"` |
+| `site:` | Restrict results to a website or domain. | `site:github.com "examplehandle"` |
+| `-` | Exclude a term or website. | `"Alex Example" -site:pinterest.com` |
+| `filetype:` | Restrict results to a file format. | `"Alex Example" conference filetype:pdf` |
+| `after:` | Filter by Google's associated page date after a specified date. | `"examplehandle" after:2024-01-01` |
+| `before:` | Filter by Google's associated page date before a specified date. | `"examplehandle" before:2025-01-01` |
+
+### Example Queries
+
+- `"examplehandle"`
+- `"Alex Example" "conference"`
+- `site:github.com "examplehandle"`
+- `site:reddit.com "examplehandle"`
+- `site:youtube.com "@examplehandle"`
+- `"distinctive sentence from a public bio"`
+- `"Alex Example" filetype:pdf`
+- `"examplehandle" after:2024-01-01 before:2025-01-01`
+
+### References
+
+| Resource | Link |
+|---|---|
+| Google — Refine Searches | [Documentation](https://support.google.com/websearch/answer/2466433?hl=en) |
+| Google — Advanced Search | [Website](https://www.google.com/advanced_search) |
+| Bing — Advanced Search Keywords | [Documentation](https://support.microsoft.com/en-us/bing/advanced-search-keywords) |
 
 ## Reverse Image Search
 
@@ -137,6 +181,16 @@ Resources for reviewing data-breach exposure and supporting authorized security 
 | People Research Bot | [Telegram](https://t.me/aE_researchBot) |
 
 ## Research Notes
+
+### Search Engines and Operators
+
+- Compare results across multiple search engines.
+- Start with a simple query and add restrictions gradually.
+- Do not insert a space after operators such as `site:` or `filetype:`.
+- Operator support and behavior differ between search engines.
+- Date filters are not proof of an original publication or capture date.
+- Search engines do not index every public page.
+- Confirm findings on the source page; snippets may be outdated.
 
 ### Image Search Workflow
 
