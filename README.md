@@ -10,6 +10,13 @@ A curated collection of OSINT tools, resources, and techniques for open-source r
 - [Stock Images and Visual Discovery](#stock-images-and-visual-discovery)
 - [Additional Resources](#additional-resources)
 - [EXIF & Metadata](#exif--metadata)
+- [Usernames & Profiles](#usernames--profiles)
+- [Social Media & Account History](#social-media--account-history)
+- [General OSINT Toolkits](#general-osint-toolkits)
+- [Search Launchers](#search-launchers)
+- [Breach Intelligence & Exposure Monitoring](#breach-intelligence--exposure-monitoring)
+- [Threat Intelligence](#threat-intelligence)
+- [Telegram-Based Resources](#telegram-based-resources)
 - [Research Notes](#research-notes)
 
 ## Reverse Image Search
@@ -100,6 +107,102 @@ Collected for later evaluation. Functionality and availability have not yet been
 - Private content is generally unavailable to public search engines.
 - Domain filters narrow indexed results; they do not provide a complete search of the target platform.
 
+## Usernames & Profiles
+
+| Tool | Description | Link |
+|---|---|---|
+| Sherlock | Search for accounts by username across multiple websites. | [GitHub](https://github.com/sherlock-project/sherlock) |
+| Maigret | Username-based profile discovery, public profile information collection, and reporting. | [GitHub](https://github.com/soxoj/maigret) |
+| Blackbird | Search for accounts by username and email across supported platforms. | [GitHub](https://github.com/antoniaci/blackbird) |
+| Investigo | Find usernames and download available account data across supported social platforms. | [GitHub](https://github.com/tdh8316/Investigo) |
+| Linkook | Discover linked social accounts and associated public information from a username. | [GitHub](https://github.com/JackJuly/linkook) |
+| AnalyzeID Username Checker | Check username availability across supported social media sites. | [Website](https://analyzeid.com/username/) |
+
+### Related Tools
+
+- [Aliens_eye](https://github.com/BLINKING-IDIOT/Aliens_eye)
+- [Stalkie](https://github.com/ashendilantha/stalkie)
+- [YouTube Handles Fuzz](https://github.com/mariosantella/youtube-handles-fuzz)
+
+## Social Media & Account History
+
+| Tool | Description | Link |
+|---|---|---|
+| memory.lol | Historical Twitter/X username lookup based on public archives. | [Documentation](https://github.com/travisbrown/memory.lol) |
+| lolarchiver — Twitter | Historical Twitter/X profile information, including usernames, display names, and bios. | [Website](https://twitter.lolarchiver.com/) |
+| ShareTrace | Analyze supported share links for exposed account identifiers and metadata. | [GitHub](https://github.com/hondling/sharetrace) |
+
+### Related Resources
+
+- [Rosint](https://www.rosint.dev/)
+
+## General OSINT Toolkits
+
+| Tool | Description | Link |
+|---|---|---|
+| E4GL30S1NT | Modular information-gathering toolkit covering usernames, metadata, and network lookups. | [GitHub](https://github.com/C0MPL3XDEV/E4GL30S1NT) |
+| SIGIT | General information-gathering toolkit with multiple reconnaissance modules. | [GitHub](https://github.com/termuxhackers-id/SIGIT) |
+
+## Search Launchers
+
+| Tool | Description | Link |
+|---|---|---|
+| The OSINT Vault — Multi-Search Launcher | Prepare queries and launch searches across selected platforms. | [Website](https://theosintvault.io/multi-search-launcher) |
+
+## Breach Intelligence & Exposure Monitoring
+
+Resources for reviewing data-breach exposure and supporting authorized security research.
+
+| Tool | Description | Link |
+|---|---|---|
+| DeHashed | Breach-data search, exposure monitoring, and API access. | [Website](https://dehashed.com/) |
+| Have I Been Pwned | Email breach checks and exposure notifications. | [Website](https://haveibeenpwned.com/) |
+| Snusbase | Data-breach search service. | [Website](https://snusbase.com/) |
+| CheckLeaked | Data-breach search and exposure checks. | [Website](https://checkleaked.cc/) |
+| OSINTLeak | Breach intelligence and stealer-log search platform. | [Website](https://osintleak.com/) |
+
+### Related Resources
+
+- [0t.rocks](https://search.0t.rocks/)
+- [GhostProject](https://ghostproject.fr/)
+
+## Threat Intelligence
+
+| Tool | Description | Link |
+|---|---|---|
+| Threat Actor Username Search | Username-search resource focused on threat-actor research. | [Website](https://threatactorusernames.com/) |
+
+## Telegram-Based Resources
+
+| Tool | Link |
+|---|---|
+| EuroNJ OSINT Bot | [Telegram](https://t.me/euronjsearch_bot) |
+| People Research Bot | [Telegram](https://t.me/aE_researchBot) |
+
+## Research Notes
+
+### Username & Account Verification
+
+- Matching usernames do not prove that accounts belong to the same person.
+- Availability checks and account-discovery tools can produce false positives and false negatives.
+- Confirm results by opening source profiles and reviewing their public context.
+- Usernames can change or be reassigned. Record timestamps and platform account IDs where available.
+- Distinguish confirmed findings from assumptions and unresolved matches.
+
+### Historical Records
+
+- Archive coverage is incomplete. Missing history does not prove that an account or post never existed.
+- An observation or indexing date is not necessarily the date a profile changed.
+- Historical information may no longer describe the current account holder.
+- Record source URLs and access dates when documenting findings.
+
+### Breach Data & Threat Intelligence
+
+- Breach records may be outdated, duplicated, misattributed, or fabricated.
+- Dataset size does not establish accuracy, uniqueness, or coverage.
+- A matching record alone does not establish identity or current account ownership.
+- A username appearing in a threat-intelligence database does not establish wrongdoing by its current holder.
+- Use breach services to assess your own exposure or conduct authorized security research.
 
 ### Repository Notes
 
