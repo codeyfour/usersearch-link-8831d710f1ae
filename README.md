@@ -39,7 +39,8 @@ These services search by facial similarity rather than only matching copies of a
 | PimEyes | [Website](https://pimeyes.com/) |
 | EyeMatch | [Website](https://eyematch.ai/) |
 | FaceCheck.ID | [Website](https://facecheck.id/) |
-| FaceOnLive | [Website](https://faceonlive.com/) · [Hugging Face Space](https://huggingface.co/spaces/FaceOnLive/Face-Search-Online) |
+| FaceOnLive | [Website](https://faceonlive.com/) |
+| FaceOnLive — Hugging Face Space | [Website](https://huggingface.co/spaces/FaceOnLive/Face-Search-Online) |
 | Search4Faces | [Website](https://search4faces.com/en/) |
 
 ## Stock Images and Visual Discovery
