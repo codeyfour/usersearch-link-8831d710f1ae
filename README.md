@@ -9,6 +9,7 @@ A curated collection of OSINT tools, resources, and techniques for open-source r
 - [Face Search](#face-search)
 - [Stock Images and Visual Discovery](#stock-images-and-visual-discovery)
 - [Additional Resources](#additional-resources)
+- [EXIF & Metadata](#exif--metadata)
 - [Research Notes](#research-notes)
 
 ## Reverse Image Search
@@ -59,6 +60,14 @@ Collected for later evaluation. Functionality and availability have not yet been
 | Reversly | [Website](https://reversly.ai/) |
 | FaceSeek | [Website](https://faceseek.online/) |
 
+## EXIF & Metadata
+
+| Tool | Description | Link |
+|---|---|---|
+| exif.tools | Online viewer for EXIF and other file metadata. | [Website](https://exif.tools/) |
+| ExifHub | Browser-based photo metadata viewer; according to the provider, images are processed locally without server uploads. | [Website](https://exifhub.com/exif-viewer/) |
+| ExifTool | Local command-line tool for reading metadata from images, videos, documents, and other files. | [Website](https://exiftool.org/) |
+
 ## Research Notes
 
 ### Image Search Workflow
@@ -77,6 +86,7 @@ Collected for later evaluation. Functionality and availability have not yet been
 - Try crops or background removal as additional variants; backgrounds can contain useful matching details.
 - AI enhancement can invent details and reduce matching accuracy. Do not treat enhanced details as evidence.
 - Metadata may contain camera information and timestamps, but can be missing, modified, or stripped by platforms.
+- Social media platforms and messaging apps often strip EXIF metadata or re-encode images. Metadata analysis may therefore provide little information about the original capture. Files sent as original documents may retain metadata, depending on the service and settings. Missing EXIF data is not evidence of manipulation.
 - Preserve the original file and edit copies only.
 
 ### Interpreting Results
@@ -89,8 +99,7 @@ Collected for later evaluation. Functionality and availability have not yet been
 - Image quality and visual style alone cannot reliably establish a photo’s age.
 - Private content is generally unavailable to public search engines.
 - Domain filters narrow indexed results; they do not provide a complete search of the target platform.
-- Pinterest pins and Tumblr reposts may lead to earlier sources, but are not necessarily the original publication.
-- No verified Snapchat-wide reverse image search is included in this collection.
+
 
 ### Repository Notes
 
