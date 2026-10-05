@@ -130,7 +130,7 @@ Services that search by facial similarity rather than only matching copies of a 
 | Tool | Description | Link |
 |---|---|---|
 | memory.lol | Historical Twitter/X username lookup based on public archives. | [Documentation](https://github.com/travisbrown/memory.lol) |
-| lolarchiver — Twitter | Historical Twitter/X profile information, including usernames, display names, and bios. | [Website](https://twitter.lolarchiver.com/) |
+| lolarchiver | Platform-specific tools for researching username changes, profile history, and archived activity. | [Website](https://lolarchiver.com/) |
 | ShareTrace | Analyze supported share links for exposed account identifiers and metadata. | [GitHub](https://github.com/hondling/sharetrace) |
 | Rosint | Reddit research service focused on post and comment history, including archived deleted content. | [Website](https://www.rosint.dev/) |
 
