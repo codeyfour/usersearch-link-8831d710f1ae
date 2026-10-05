@@ -53,7 +53,7 @@ for open-source research and verification.
 - [Search Launchers](#search-launchers)
 - [Business & Company Research](#business--company-research)
 - [Domains & Infrastructure](#domains--infrastructure)
-- [Phone Number Validation](#phone-number-validation)
+- [Phone Number Research](#phone-number-research) 
 - [Web Archives](#web-archives)
   - [Archive APIs](#archive-apis)
 - [Breach Intelligence & Exposure Monitoring](#breach-intelligence--exposure-monitoring)
@@ -264,13 +264,22 @@ Investigate websites, domain relationships, and recorded web activity.
 
 [Back to contents](#contents)
 
-## Phone Number Validation
+## Phone Number Research
 
-Validate number formats and retrieve available telecommunications metadata.
+Research phone-number metadata, associated accounts, public directory listings, and community reports.
 
 | Tool | Description | Type | Links |
 |---|---|---|---|
+| PhoneInfoga | Phone-number research framework combining basic metadata with configurable external APIs, directories, and search engines. | CLI · Web · API | [GitHub](https://github.com/sundowndev/phoneinfoga) |
+| PhoneNumber-OSINT | Python command-line tool for gathering phone-number information, with setup instructions for Linux and Termux. | CLI | [GitHub](https://github.com/spider863644/PhoneNumber-OSINT) |
+| Epieos | Reverse lookup for phone numbers and email addresses to discover associated accounts on supported services. | Web | [Website](https://epieos.com/) |
+| 2Chat WhatsApp Checker | Check whether a phone number is associated with a WhatsApp account. | Web · API | [Website](https://2chat.co/tools/whatsapp-checker) |
 | Twilio Lookup | Validate phone numbers and retrieve additional metadata, such as line type and carrier, through supported data packages. | API | [Documentation](https://www.twilio.com/docs/lookup/v2-api) |
+| Numverify | Validate international phone numbers and retrieve formatting, country, carrier, and line-type information. | API | [Website](https://numverify.com/) |
+| Veriphone | Validate and format phone numbers and retrieve country, carrier, and phone-type information. | Web · API | [Website](https://veriphone.io/) |
+| Das Telefonbuch — Reverse Lookup | Search German public directory entries by phone number where reverse lookup is permitted. | Web | [Website](https://www.dastelefonbuch.de/R%C3%BCckw%C3%A4rts-Suche) |
+| AnyWho | US people-search service with name-based search and reverse phone lookup. | Web | [Website](https://www.anywho.com/) |
+| tellows | Look up community ratings and reports about telephone numbers, including reported spam and unwanted calls. | Web | [Website](https://www.tellows.de/) |
 
 [Back to contents](#contents)
 
