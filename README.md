@@ -7,6 +7,7 @@ A curated collection of OSINT tools, resources, and techniques for open-source r
 - [Reverse Image Search](#reverse-image-search)
 - [Anime and Illustrations](#anime-and-illustrations)
 - [Face Search](#face-search)
+- [Stock Images and Visual Discovery](#stock-images-and-visual-discovery)
 - [Additional Resources](#additional-resources)
 - [Research Notes](#research-notes)
 
@@ -39,8 +40,18 @@ These services search by facial similarity rather than only matching copies of a
 | EyeMatch | [Website](https://eyematch.ai/) |
 | FaceCheck.ID | [Website](https://facecheck.id/) |
 | FaceOnLive | [Website](https://faceonlive.com/) · [Hugging Face Space](https://huggingface.co/spaces/FaceOnLive/Face-Search-Online) |
+| Search4Faces | [Website](https://search4faces.com/en/) |
+
+## Stock Images and Visual Discovery
+
+| Tool | Description | Link |
+|---|---|---|
+| Everypixel | Search engine for stock photography and illustrations across multiple sources. | [Website](https://www.everypixel.com/) |
+| Pinterest | Visual discovery platform for finding images and related ideas. Results may be reposts rather than original sources. | [Website](https://www.pinterest.com/) |
 
 ## Additional Resources
+
+Collected for later evaluation. Functionality and availability have not yet been independently verified.
 
 | Tool | Link |
 |---|---|
@@ -60,6 +71,14 @@ These services search by facial similarity rather than only matching copies of a
 6. Search additional photos separately.
 7. Open source pages and check the surrounding context.
 
+### Image Preparation and Metadata
+
+- Always search the original image first.
+- Try crops or background removal as additional variants; backgrounds can contain useful matching details.
+- AI enhancement can invent details and reduce matching accuracy. Do not treat enhanced details as evidence.
+- Metadata may contain camera information and timestamps, but can be missing, modified, or stripped by platforms.
+- Preserve the original file and edit copies only.
+
 ### Interpreting Results
 
 - No matches do not prove that an image is original or a profile is authentic.
@@ -69,6 +88,8 @@ These services search by facial similarity rather than only matching copies of a
 - The earliest result found is not necessarily the original source.
 - Image quality and visual style alone cannot reliably establish a photo’s age.
 - Private content is generally unavailable to public search engines.
+- Domain filters narrow indexed results; they do not provide a complete search of the target platform.
+- Pinterest pins and Tumblr reposts may lead to earlier sources, but are not necessarily the original publication.
 - No verified Snapchat-wide reverse image search is included in this collection.
 
 ### Repository Notes
