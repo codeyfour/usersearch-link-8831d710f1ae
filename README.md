@@ -10,7 +10,6 @@ A curated collection of OSINT tools, resources, and techniques for open-source r
 - [Anime and Illustrations](#anime-and-illustrations)
 - [Face Search](#face-search)
 - [Stock Images and Visual Discovery](#stock-images-and-visual-discovery)
-- [Additional Resources](#additional-resources)
 - [EXIF & Metadata](#exif--metadata)
 - [Usernames & Profiles](#usernames--profiles)
 - [Social Media & Account History](#social-media--account-history)
@@ -25,11 +24,11 @@ A curated collection of OSINT tools, resources, and techniques for open-source r
 
 | Tool | Description | Link |
 |---|---|---|
-| Google | General web search with advanced search operators. | [Website](https://www.google.com/) |
-| Bing | Alternative web search with advanced search keywords. | [Website](https://www.bing.com/) |
+| Google | General web search with operators for filtering by phrase, domain, file type, and date. | [Website](https://www.google.com/) |
+| Bing | General web search with advanced search keywords and filters. | [Website](https://www.bing.com/) |
 | Brave Search | Web search using an independent search index. | [Website](https://search.brave.com/) |
-| DuckDuckGo | Privacy-focused general web search. | [Website](https://duckduckgo.com/) |
-| Yandex | Additional search engine for comparing results across providers. | [Website](https://yandex.com/) |
+| DuckDuckGo | Privacy-focused search engine for general web research. | [Website](https://duckduckgo.com/) |
+| Yandex | General web search for finding additional sources and comparing results across providers. | [Website](https://yandex.com/) |
 
 ## Google Dorking & Search Operators
 
@@ -57,65 +56,60 @@ Use search operators to narrow results by phrase, website, file type, or date.
 
 ### References
 
-| Resource | Link |
-|---|---|
-| Google — Refine Searches | [Documentation](https://support.google.com/websearch/answer/2466433?hl=en) |
-| Google — Advanced Search | [Website](https://www.google.com/advanced_search) |
-| Bing — Advanced Search Keywords | [Documentation](https://support.microsoft.com/en-us/bing/advanced-search-keywords) |
+| Resource | Description | Link |
+|---|---|---|
+| Google — Refine Searches | Official guidance on search operators and result filtering. | [Documentation](https://support.google.com/websearch/answer/2466433?hl=en) |
+| Google — Advanced Search | Form-based interface for combining search restrictions. | [Website](https://www.google.com/advanced_search) |
+| Bing — Advanced Search Keywords | Official reference for Bing's advanced search keywords. | [Documentation](https://support.microsoft.com/en-us/bing/advanced-search-keywords) |
 
 ## Reverse Image Search
 
 | Tool | Description | Link |
 |---|---|---|
 | Google Lens | Visual search for objects, similar images, and related webpages. | [Website](https://lens.google/) |
-| Bing Visual Search | Image-based search and visually similar results. | [Website](https://www.bing.com/visualsearch) |
-| Yandex Images | Reverse image search and similar images. | [Website](https://yandex.com/images/) |
-| Baidu Images | Image search engine with a Chinese interface. | [Website](https://image.baidu.com/) |
-| TinEye | Search for image copies and modified versions. | [Website](https://tineye.com/) |
-| Copyseeker | Search for image sources and appearances online. | [Website](https://copyseeker.net/) |
-| Lenso.ai | Search for image copies using the “Duplicates” category. | [Website](https://lenso.ai/) |
-| PicDetective | Reverse image search. | [Website](https://picdetective.com/) |
+| Bing Visual Search | Image-based search for visually similar images and related content. | [Website](https://www.bing.com/visualsearch) |
+| Yandex Images | Reverse image search and similar-image discovery. | [Website](https://yandex.com/images/) |
+| Baidu Images | Image search engine with image-upload search and a Chinese interface. | [Website](https://image.baidu.com/) |
+| TinEye | Search for copies of an image, including modified versions. | [Website](https://tineye.com/) |
+| Copyseeker | Reverse image search for locating image sources and appearances online. | [Website](https://copyseeker.net/) |
+| Lenso.ai | Image search with a “Duplicates” category for finding copies of a photograph or image. | [Website](https://lenso.ai/) |
+| PicDetective | Reverse image search for locating matching images online. | [Website](https://picdetective.com/) |
+| Reversly | Reverse image search service using an uploaded image as the search input. | [Website](https://reversly.ai/) |
 
 ## Anime and Illustrations
 
 | Tool | Description | Link |
 |---|---|---|
-| SauceNAO | Source search for artwork, anime, and manga images. | [Website](https://saucenao.com/) |
+| SauceNAO | Source search for artwork, anime, manga, and related imagery. | [Website](https://saucenao.com/) |
 
 ## Face Search
 
-These services search by facial similarity rather than only matching copies of a complete image. Listed for reference and checking your own image exposure.
+Services that search by facial similarity rather than only matching copies of a complete image. Listed for reference and reviewing your own image exposure.
 
-| Tool | Link |
-|---|---|
-| PimEyes | [Website](https://pimeyes.com/) |
-| EyeMatch | [Website](https://eyematch.ai/) |
-| FaceCheck.ID | [Website](https://facecheck.id/) |
-| FaceOnLive — Hugging Face Space | [Hugging Face](https://huggingface.co/spaces/FaceOnLive/Face-Search-Online) |
-| Search4Faces | [Website](https://search4faces.com/en/) |
+| Tool | Description | Link |
+|---|---|---|
+| PimEyes | Face-based image search for finding online photographs with similar facial features. | [Website](https://pimeyes.com/) |
+| EyeMatch | Face-search service for locating visually matching photographs online. | [Website](https://eyematch.ai/) |
+| FaceCheck.ID | Facial-similarity search with links to indexed image sources. | [Website](https://facecheck.id/) |
+| FaceOnLive — Hugging Face Space | Hosted interface for FaceOnLive's reverse face-search service. | [Hugging Face](https://huggingface.co/spaces/FaceOnLive/Face-Search-Online) |
+| Search4Faces | Face search across selectable collections of profile photographs and avatars. | [Website](https://search4faces.com/en/) |
+| SurfFace | Face-search service combining its own index with external image-search sources. | [Website](https://surfface.com/) |
+| FaceSeek | Reverse face-search service using uploaded photographs. | [Website](https://faceseek.online/) |
 
 ## Stock Images and Visual Discovery
 
 | Tool | Description | Link |
 |---|---|---|
 | Everypixel | Search engine for stock photography and illustrations across multiple sources. | [Website](https://www.everypixel.com/) |
-| Pinterest | Visual discovery platform for finding images and related ideas. Results may be reposts rather than original sources. | [Website](https://www.pinterest.com/) |
-
-## Additional Resources
-
-| Tool | Link |
-|---|---|
-| SurfFace | [Website](https://surfface.com/) |
-| Reversly | [Website](https://reversly.ai/) |
-| FaceSeek | [Website](https://faceseek.online/) |
+| Pinterest | Visual discovery platform for finding images, related ideas, and linked source pages. | [Website](https://www.pinterest.com/) |
 
 ## EXIF & Metadata
 
 | Tool | Description | Link |
 |---|---|---|
-| exif.tools | Online viewer for EXIF and other file metadata. | [Website](https://exif.tools/) |
-| ExifHub | Browser-based photo metadata viewer; according to the provider, images are processed locally without server uploads. | [Website](https://exifhub.com/exif-viewer/) |
-| ExifTool | Local command-line tool for reading metadata from images, videos, documents, and other files. | [Website](https://exiftool.org/) |
+| exif.tools | Online viewer for EXIF and other metadata embedded in images and files. | [Website](https://exif.tools/) |
+| ExifHub | Browser-based photo metadata viewer with local processing according to the provider. | [Website](https://exifhub.com/exif-viewer/) |
+| ExifTool | Local command-line application for reading metadata from images, videos, documents, and other files. | [Website](https://exiftool.org/) |
 
 ## Usernames & Profiles
 
@@ -127,9 +121,9 @@ These services search by facial similarity rather than only matching copies of a
 | Investigo | Find usernames and download available account data across supported social platforms. | [GitHub](https://github.com/tdh8316/Investigo) |
 | Linkook | Discover linked social accounts and associated public information from a username. | [GitHub](https://github.com/JackJuly/linkook) |
 | AnalyzeID Username Checker | Check username availability across supported social media sites. | [Website](https://analyzeid.com/username/) |
-| Aliens_eye | — | [GitHub](https://github.com/BLINKING-IDIOT/Aliens_eye) |
-| Stalkie | — | [GitHub](https://github.com/ashendilantha/stalkie) |
-| YouTube Handles Fuzz | — | [GitHub](https://github.com/mariosantella/youtube-handles-fuzz) |
+| Aliens_eye | Username-search tool for discovering accounts across social platforms. | [GitHub](https://github.com/BLINKING-IDIOT/Aliens_eye) |
+| Stalkie | Go-based username-research tool with confidence scoring and structured result exports. | [GitHub](https://github.com/ashendilantha/stalkie) |
+| YouTube Handles Fuzz | Tool for checking YouTube handle candidates to discover matching channels. | [GitHub](https://github.com/mariosantella/youtube-handles-fuzz) |
 
 ## Social Media & Account History
 
@@ -138,20 +132,20 @@ These services search by facial similarity rather than only matching copies of a
 | memory.lol | Historical Twitter/X username lookup based on public archives. | [Documentation](https://github.com/travisbrown/memory.lol) |
 | lolarchiver — Twitter | Historical Twitter/X profile information, including usernames, display names, and bios. | [Website](https://twitter.lolarchiver.com/) |
 | ShareTrace | Analyze supported share links for exposed account identifiers and metadata. | [GitHub](https://github.com/hondling/sharetrace) |
-| Rosint | — | [Website](https://www.rosint.dev/) |
+| Rosint | Reddit research service focused on post and comment history, including archived deleted content. | [Website](https://www.rosint.dev/) |
 
 ## General OSINT Toolkits
 
 | Tool | Description | Link |
 |---|---|---|
 | E4GL30S1NT | Modular information-gathering toolkit covering usernames, metadata, and network lookups. | [GitHub](https://github.com/C0MPL3XDEV/E4GL30S1NT) |
-| SIGIT | General information-gathering toolkit with multiple reconnaissance modules. | [GitHub](https://github.com/termuxhackers-id/SIGIT) |
+| SIGIT | General information-gathering toolkit combining multiple reconnaissance modules. | [GitHub](https://github.com/termuxhackers-id/SIGIT) |
 
 ## Search Launchers
 
 | Tool | Description | Link |
 |---|---|---|
-| The OSINT Vault — Multi-Search Launcher | Prepare queries and launch searches across selected platforms. | [Website](https://theosintvault.io/multi-search-launcher) |
+| The OSINT Vault — Multi-Search Launcher | Prepare queries and launch searches across selected platforms from a single interface. | [Website](https://theosintvault.io/multi-search-launcher) |
 
 ## Breach Intelligence & Exposure Monitoring
 
@@ -160,25 +154,25 @@ Resources for reviewing data-breach exposure and supporting authorized security 
 | Tool | Description | Link |
 |---|---|---|
 | DeHashed | Breach-data search, exposure monitoring, and API access. | [Website](https://dehashed.com/) |
-| Have I Been Pwned | Email breach checks and exposure notifications. | [Website](https://haveibeenpwned.com/) |
-| Snusbase | Data-breach search service. | [Website](https://snusbase.com/) |
-| CheckLeaked | Data-breach search and exposure checks. | [Website](https://checkleaked.cc/) |
-| OSINTLeak | Breach intelligence and stealer-log search platform. | [Website](https://osintleak.com/) |
-| 0t.rocks | — | [Website](https://search.0t.rocks/) |
-| GhostProject | — | [Website](https://ghostproject.fr/) |
+| Have I Been Pwned | Email breach checks and notifications about newly recorded exposure. | [Website](https://haveibeenpwned.com/) |
+| Snusbase | Search service for records from data breaches. | [Website](https://snusbase.com/) |
+| CheckLeaked | Data-breach search and exposure-checking service. | [Website](https://checkleaked.cc/) |
+| OSINTLeak | Breach-intelligence platform with breach-data and stealer-log search. | [Website](https://osintleak.com/) |
+| 0t.rocks | Dataset-search service associated with the Zero Trust Search Engine project. | [Website](https://search.0t.rocks/) |
+| GhostProject | Search resource associated with leaked datasets and credential-exposure research. | [Website](https://ghostproject.fr/) |
 
 ## Threat Intelligence
 
 | Tool | Description | Link |
 |---|---|---|
-| Threat Actor Username Search | Username-search resource focused on threat-actor research. | [Website](https://threatactorusernames.com/) |
+| Threat Actor Username Search | Specialized username-search resource focused on threat-actor research. | [Website](https://threatactorusernames.com/) |
 
 ## Telegram-Based Resources
 
-| Tool | Link |
-|---|---|
-| EuroNJ OSINT Bot | [Telegram](https://t.me/euronjsearch_bot) |
-| People Research Bot | [Telegram](https://t.me/aE_researchBot) |
+| Tool | Description | Link |
+|---|---|---|
+| EuroNJ OSINT Bot | Telegram-based resource listed for OSINT research queries. | [Telegram](https://t.me/euronjsearch_bot) |
+| People Research Bot | Telegram-based resource listed for people-research queries. | [Telegram](https://t.me/aE_researchBot) |
 
 ## Research Notes
 
@@ -220,6 +214,7 @@ Resources for reviewing data-breach exposure and supporting authorized security 
 - Publication dates, indexing dates, and capture dates are different.
 - The earliest result found is not necessarily the original source.
 - Image quality and visual style alone cannot reliably establish a photo’s age.
+- Pinterest pins and other reposts are not necessarily original sources.
 - Private content is generally unavailable to public search engines.
 - Domain filters narrow indexed results; they do not provide a complete search of the target platform.
 
@@ -249,7 +244,6 @@ Resources for reviewing data-breach exposure and supporting authorized security 
 ### Repository Notes
 
 - Inclusion is not an endorsement.
-- Distinguish provider claims, third-party reports, and independent testing.
 - Features, availability, and pricing may change.
 - Review privacy practices before uploading files or submitting queries.
 - Keep personal search-result links and sensitive material out of this repository.
