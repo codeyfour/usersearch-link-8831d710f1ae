@@ -27,6 +27,8 @@ for open-source research and verification.
 
 > **Research with context.** Record sources, compare findings, and distinguish evidence from assumptions.
 
+> **Disclaimer.** This repository is a collection of links to publicly available tools and resources, shared for education, journalism, and security awareness. Inclusion is not an endorsement. Use is at your own responsibility and must comply with applicable law (for example data-protection and criminal law) and the terms of each service. See [Scope, law, and limits](#research-notes). The maintainer is not responsible for third-party content or how the listed tools are used. Pricing and availability may change.
+
 ## Start Here
 
 | Starting point | Explore |
@@ -165,6 +167,8 @@ Locate sources for artwork and illustrated media.
 ## Face Search
 
 Services that search by facial similarity. Similarity alone does not establish identity.
+
+> **Note.** Processing biometric data of other people is regulated in many jurisdictions (e.g. GDPR in the EU). Use these services only for lawful purposes, such as checking your own photos or verifying public-interest material. Do not upload images of private individuals without a valid legal basis.
 
 | Tool | Description | Type | Access | Links |
 |---|---|---|---|---|
@@ -390,6 +394,8 @@ Investigate websites, domain relationships, and recorded web activity.
 
 Research phone-number metadata, associated accounts, public directory listings, and community reports.
 
+> **Note.** Phone numbers are personal data. Account-existence checks (such as WhatsApp lookups) can be misused for profiling or harassment. Use them only for lawful purposes, e.g. verifying your own contacts or authorized research.
+
 | Tool | Description | Type | Access | Links |
 |---|---|---|---|---|
 | PhoneInfoga | Phone-number research framework combining basic metadata with configurable external APIs, directories, and search engines. | CLI · Web · API | Free | [GitHub](https://github.com/sundowndev/phoneinfoga) |
@@ -438,6 +444,8 @@ Query web archives and digital collections programmatically.
 
 Resources for reviewing your own data-breach exposure and supporting authorized security research.
 
+> **Note.** Several services below index data from leaks and breaches. Use them only to check your own exposure or for authorized security research. Do not use leaked credentials or personal data of others to access accounts, to profile people, or to publish. Possessing or distributing such data can be a criminal offense in some countries. Availability and legality of individual services may change.
+
 | Tool | Description | Type | Access | Links |
 |---|---|---|---|---|
 | DeHashed | Breach-data search, exposure monitoring, and API access. | Web · API | Paid | [Website](https://dehashed.com/) |
@@ -464,6 +472,8 @@ Investigate technical indicators and consult threat-research resources.
 ## Telegram-Based Resources
 
 Research interfaces and resources associated with Telegram.
+
+> **Note.** The origin of data behind some bots is unclear and may include leaked or unlawfully collected data. Treat results with caution, verify independently, and follow applicable law.
 
 | Tool | Description | Type | Access | Links |
 |---|---|---|---|---|
